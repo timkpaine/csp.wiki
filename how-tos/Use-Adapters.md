@@ -1,1 +1,0 @@
-# Use Adapters (coming soon)

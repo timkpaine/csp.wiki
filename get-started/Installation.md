@@ -17,4 +17,4 @@ conda install csp -c conda-forge
 ## Source installation
 
 For other platforms, follow the instructions to [build CSP from
-source](../dev-guides/Build-CSP-from-Source.md).
+source](Build-CSP-from-Source).
